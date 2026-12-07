@@ -1,0 +1,13 @@
+<section id="approach" class="alt">
+<p class="eyebrow">Approach</p>
+<h2>Two standard tests, then we ask who is converging</h2>
+<div class="steps">
+<div class="step"><p class="n">1</p><h3>σ-convergence</h3><p>Is the spread of log GDP per head across regions shrinking year by year?</p></div>
+<div class="step"><p class="n">2</p><h3>β-convergence</h3><p>Did regions that were poorer in 2012 grow faster up to 2024? A regression of growth on starting income.</p></div>
+<div class="step"><p class="n">3</p><h3>Who converges?</h3><p>Split the gap into between and within countries. Old vs new member states. Test on held-out years.</p></div>
+<div class="step"><p class="n">4</p><h3>Which regions are alike?</h3><p>k-means clustering on income, growth, employment and sector mix, checked with a second method.</p></div>
+</div>
+<div class="spacer"></div>
+<p class="small">Logs, so that gaps are relative (a doubling counts the same anywhere). Robust standard errors throughout. Python: pandas, statsmodels, scikit-learn.</p>
+<aside>We use the two standard convergence tests from economics. Sigma asks whether the spread between regions shrinks over time. Beta asks whether poorer regions grow faster. If both say yes, the evidence is strong. Then we ask who is converging: countries, or regions inside countries. We test whether the model predicts held-out years, and we cluster regions to see which types exist. We work in logs, so that a doubling of income counts the same for a poor region as for a rich one. About 45 seconds.</aside>
+</section>
