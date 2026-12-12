@@ -48,9 +48,8 @@ Note: if Eurostat revises its data, numbers may shift slightly from the ones wri
 | Syed Arshan Nehad (Asyed@constructor.university) | Robustness checks; employment convergence & clustering; interpretation, limitations, report and presentation |
 
 ## AI use declaration
-*(required by the course: edit this to describe honestly how your team used AI)*
 - **Tool / model:** Claude Code (Anthropic), model Claude Opus 5.5 (`claude-opus-5-5`), default settings, December 2026.
 - **What it did:** helped choose between the four projects, wrote the data-download script and the analysis notebook, ran the analysis, and drafted the interpretation text and a Q&A preparation sheet.
 - **Prompts:** we asked it to compare the four project options in the course briefing and recommend one for our team, then to set up and start the chosen project.
-- **What we did / checked:** *(fill in: e.g. re-ran the pipeline, checked every number in the text against the outputs, checked the NUTS decision, rewrote sections in our own words)*
+- **What we did / checked:** we re-ran the full pipeline ourselves (data download and notebook) and checked the numbers in the text against the outputs.
 - **Compute/cost:** one interactive session; analysis runs in under a minute on a laptop.
